@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile - Yapp</title>
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div id="site-nav"></div>
+        <main class="main">
+            <header class="page-heading">
+                <h1>Profile</h1>
+            </header>
+            <section class="panel profile">
+                <h1 id="name">Loading…</h1>
+                <p id="handle" class="muted"></p>
+                <p id="profile-bio" class="profile-bio"></p>
+                <p id="joined" class="muted"></p>
+                <div class="profile-meta">
+                    <a id="following"></a>
+                    <a id="followers"></a>
+                    <span id="post-count"></span>
+                </div>
+                <div id="actions"></div>
+            </section>
+            <form id="edit-form" class="panel edit-form" hidden novalidate>
+                <div class="form-group">
+                    <label for="display_name">Display name</label>
+                    <input id="display_name" maxlength="50">
+                    <span class="error-message" id="display_name-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="bio">Bio</label>
+                    <textarea id="bio" rows="4" maxlength="160"></textarea>
+                    <span class="error-message" id="bio-error"></span>
+                </div>
+                <div class="edit-actions">
+                    <button id="edit-cancel" class="btn btn-secondary" type="button">Cancel</button>
+                    <button class="btn btn-primary" type="submit">Save</button>
+                </div>
+            </form>
+            <section class="panel">
+                <h2>Posts</h2>
+                <div id="posts"></div>
+                <button id="more" class="btn btn-secondary more-button" type="button" hidden>Load more</button>
+            </section>
+        </main>
+    </div>
+    <div id="toast-container" class="toast-container"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/profile.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home - Yapp</title>
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div id="site-nav"></div>
+        <main class="main">
+            <header class="page-heading">
+                <h1 id="greeting">Home</h1>
+            </header>
+            <section class="panel tweet-form">
+                <form id="post-form" novalidate>
+                    <textarea id="content" rows="4" maxlength="280" placeholder="What’s happening?"></textarea>
+                    <span class="error-message" id="content-error"></span>
+                    <div class="tweet-form-footer">
+                        <span id="count" class="muted">0/280</span>
+                        <button class="btn btn-primary" type="submit">Post</button>
+                    </div>
+                </form>
+            </section>
+            <section class="panel">
+                <div id="posts"></div>
+                <button id="more" class="btn btn-secondary more-button" type="button" hidden>Load more</button>
+            </section>
+        </main>
+    </div>
+    <div id="toast-container" class="toast-container"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/index.js"></script>
+</body>
+
+</html>

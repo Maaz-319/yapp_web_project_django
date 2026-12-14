@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search - Yapp</title>
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div id="site-nav"></div>
+        <main class="main">
+            <header class="page-heading">
+                <h1>Find people</h1>
+            </header>
+            <section class="panel">
+                <form id="search-form" class="search-row">
+                    <input id="q" type="search" placeholder="Search usernames or names" autocomplete="off">
+                    <button class="btn btn-primary" type="submit">Search</button>
+                </form>
+                <div id="results"><p class="empty-message">Search for a username or display name.</p></div>
+            </section>
+        </main>
+    </div>
+    <div id="toast-container" class="toast-container"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/search.js"></script>
+</body>
+
+</html>
