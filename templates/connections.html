@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connections - Yapp</title>
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div id="site-nav"></div>
+        <main class="main">
+            <header class="page-heading">
+                <h1 id="title">Connections</h1>
+            </header>
+            <section class="panel">
+                <div class="tab-row">
+                    <a id="tab-followers">Followers</a>
+                    <a id="tab-following">Following</a>
+                </div>
+                <div id="users"></div>
+                <button id="more" class="btn btn-secondary more-button" type="button" hidden>Load more</button>
+            </section>
+        </main>
+    </div>
+    <div id="toast-container" class="toast-container"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/connections.js"></script>
+</body>
+
+</html>
